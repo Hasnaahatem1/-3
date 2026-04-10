@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>الدورات التدريبية</title>
+
+    <style>
+        body {
+            background-image: linear-gradient(to bottom, #11182789, #1f293752), url('1.jfif');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            color: #e2e8f0;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 30px;
+            background: #111827;
+            color: #38bdf8;
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        .courses {
+            padding: 30px 10px;
+        }
+
+        .course-box {
+            background: #111827;
+            padding: 20px;
+            width: 250px;
+            display: inline-block;
+            margin: 15px;
+            border-radius: 14px;
+            border-top: 3px solid #38bdf8;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            transition: 0.3s;
+        }
+
+        .course-box:hover {
+            transform: translateY(-5px);
+            border-top-color: #fbbf24;
+        }
+
+        .course-box h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 450px;
+            max-width: 90%;
+            border-radius: 14px;
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn {
+            padding: 12px 22px;
+            margin: 10px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .prev {
+            background: #ef4444;
+            color: white;
+        }
+
+        .prev:hover {
+            background: #dc2626;
+        }
+
+        .home {
+            background: #374151;
+            color: white;
+        }
+
+        .home:hover {
+            background: #4b5563;
+        }
+
+        .next {
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        .next:hover {
+            background: #0ea5e9;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: #1f2937;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>تخصصاتنا التدريبية</h1>
+
+    <div class="courses">
+        <div class="course-box">
+            <h3>تطوير الويب</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="course-box">
+            <h3>علم البيانات</h3>
+            <p>Python & Deep Learning</p>
+        </div>
+
+        <div class="course-box">
+            <h3>الأمن السيبراني</h3>
+            <p>حماية الشبكات والبيانات</p>
+        </div>
+    </div>
+
+    <img src="1.jpg" alt="courses">
+
+    <hr>
+
+    <a href="index.html" class="btn prev">→ السابق</a>
+    <a href="index.html" class="btn home">الرئيسية</a>
+    <a href="schedule.html" class="btn next">التالي (الجدول) ←</a>
+
+</body>
+
+</html>

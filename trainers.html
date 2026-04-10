@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>طاقم التدريب</title>
+
+    <style>
+        body {
+            background-image: linear-gradient(to bottom, #11182789, #1f293752), url('1.jfif');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            color: #e2e8f0;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 30px;
+            background: #111827;
+            color: #38bdf8;
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        .trainer-card {
+            background: #111827;
+            margin: 20px auto;
+            width: 60%;
+            padding: 20px;
+            border-radius: 14px;
+            border-right: 4px solid #38bdf8;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            text-align: right;
+            transition: 0.3s;
+        }
+
+        .trainer-card:hover {
+            transform: translateY(-5px);
+            border-right-color: #fbbf24;
+        }
+
+        img {
+            width: 400px;
+            max-width: 90%;
+            border-radius: 12px;
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn {
+            padding: 12px 22px;
+            margin: 10px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .prev {
+            background: #ef4444;
+            color: white;
+        }
+
+        .prev:hover {
+            background: #dc2626;
+        }
+
+        .home {
+            background: #374151;
+            color: white;
+        }
+
+        .home:hover {
+            background: #4b5563;
+        }
+
+        .next {
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        .next:hover {
+            background: #0ea5e9;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: #1f2937;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>نخبة من أفضل المدربين</h1>
+
+    <div class="trainer-card">
+        <b>م. أحمد محمود:</b>
+        خبير في تطوير تطبيقات الويب بخبرة تزيد عن 10 سنوات في كبرى الشركات التقنية.
+    </div>
+
+    <div class="trainer-card">
+        <b>د. سميرة ياسين:</b>
+        أستاذة الإدارة المعتمدة ومدربة في مهارات القيادة وبناء فرق العمل.
+    </div>
+
+    <img src="2.jfif" alt="trainer">
+
+    <hr>
+
+    <a href="registration.html" class="btn prev">→ السابق</a>
+    <a href="index.html" class="btn home">الرئيسية</a>
+    <a href="contact.html" class="btn next">التالي (اتصل بنا) ←</a>
+
+</body>
+
+</html>

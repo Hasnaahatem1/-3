@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>الجدول الدراسي</title>
+
+    <style>
+        body {
+            background-image: linear-gradient(to bottom, #11182789, #1f293752), url('1.jfif');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            color: #e2e8f0;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 30px;
+            background: #111827;
+            color: #38bdf8;
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        table {
+            width: 85%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background: #111827;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #1f2937;
+        }
+
+        th {
+            background: #1f2937;
+            color: #38bdf8;
+        }
+
+        tr:hover {
+            background: #1f2937;
+            transition: 0.3s;
+        }
+
+        tr:nth-child(even) {
+            background: #0b1220;
+        }
+
+        .btn {
+            padding: 12px 22px;
+            margin: 10px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .prev {
+            background: #ef4444;
+            color: white;
+        }
+
+        .prev:hover {
+            background: #dc2626;
+        }
+
+        .home {
+            background: #374151;
+            color: white;
+        }
+
+        .home:hover {
+            background: #4b5563;
+        }
+
+        .next {
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        .next:hover {
+            background: #0ea5e9;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: #1f2937;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>جدول الدورات القادمة</h1>
+
+    <table>
+        <tr>
+            <th>اسم الدورة</th>
+            <th>المحاضر</th>
+            <th>الموعد</th>
+            <th>القاعة</th>
+        </tr>
+
+        <tr>
+            <td>تصميم المواقع</td>
+            <td>م. إبراهيم فوزي</td>
+            <td>الأحد - 10 صباحاً</td>
+            <td>A1</td>
+        </tr>
+
+        <tr>
+            <td>التسجيل الرقمي</td>
+            <td>د. منى أحمد</td>
+            <td>الاثنين - 4 مساءً</td>
+            <td>B2</td>
+        </tr>
+
+        <tr>
+            <td>إدارة المشاريع</td>
+            <td>م. وائل حسن</td>
+            <td>الثلاثاء - 6 مساءً</td>
+            <td>Online</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <a href="courses.html" class="btn prev">→ السابق</a>
+    <a href="index.html" class="btn home">الرئيسية</a>
+    <a href="registration.html" class="btn next">التالي (التسجيل) ←</a>
+
+</body>
+
+</html>
